@@ -1,0 +1,14 @@
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/bin/Debug/net10.0/Jellyfin.Plugin.ClipShare.deps.json
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/bin/Debug/net10.0/Jellyfin.Plugin.ClipShare.dll
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/bin/Debug/net10.0/Jellyfin.Plugin.ClipShare.pdb
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/bin/Debug/net10.0/Jellyfin.Plugin.ClipShare.xml
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.csproj.AssemblyReference.cache
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.GeneratedMSBuildEditorConfig.editorconfig
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.AssemblyInfoInputs.cache
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.AssemblyInfo.cs
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.csproj.CoreCompileInputs.cache
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.dll
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/refint/Jellyfin.Plugin.ClipShare.dll
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.xml
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/Jellyfin.Plugin.ClipShare.pdb
+/home/adif/jellyfin-clip-share-plugin/Jellyfin.Plugin.ClipShare/obj/Debug/net10.0/ref/Jellyfin.Plugin.ClipShare.dll

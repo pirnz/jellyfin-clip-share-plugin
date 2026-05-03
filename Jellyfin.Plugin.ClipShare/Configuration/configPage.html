@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Clip Share - Configuration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .config-section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px 0;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+        .info-text {
+            color: #666;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Clip Share Plugin Configuration</h1>
+
+    <form id="configForm">
+        <div class="config-section">
+            <h2>Storage Settings</h2>
+            <label for="clipStoragePath">Clip Storage Path:</label>
+            <input type="text" id="clipStoragePath" name="clipStoragePath" />
+            <p class="info-text">Default: {data}/clipshare/</p>
+
+            <label for="maxClipSizeBytes">Max Clip Size (MB):</label>
+            <input type="number" id="maxClipSizeBytes" name="maxClipSizeBytes" value="500" />
+
+            <label for="maxClipDurationSeconds">Max Clip Duration (seconds):</label>
+            <input type="number" id="maxClipDurationSeconds" name="maxClipDurationSeconds" value="300" />
+        </div>
+
+        <div class="config-section">
+            <h2>User Quotas</h2>
+            <label for="maxClipsPerUser">Max Clips Per User:</label>
+            <input type="number" id="maxClipsPerUser" name="maxClipsPerUser" value="50" />
+
+            <label for="maxStoragePerUser">Max Storage Per User (GB):</label>
+            <input type="number" id="maxStoragePerUser" name="maxStoragePerUser" value="5" step="0.1" />
+        </div>
+
+        <div class="config-section">
+            <h2>Transcoding Settings</h2>
+            <div class="checkbox-group">
+                <input type="checkbox" id="enableTranscoding" name="enableTranscoding" checked />
+                <label for="enableTranscoding">Enable Transcoding</label>
+            </div>
+
+            <label for="defaultQuality">Default Quality:</label>
+            <select id="defaultQuality" name="defaultQuality">
+                <option value="480p">480p</option>
+                <option value="720p" selected>720p</option>
+                <option value="1080p">1080p</option>
+            </select>
+
+            <label for="videoCodec">Video Codec:</label>
+            <input type="text" id="videoCodec" name="videoCodec" value="h264" />
+
+            <label for="audioCodec">Audio Codec:</label>
+            <input type="text" id="audioCodec" name="audioCodec" value="aac" />
+        </div>
+
+        <div class="config-section">
+            <h2>Share Settings</h2>
+            <label for="defaultExpirationDays">Default Expiration (days):</label>
+            <input type="number" id="defaultExpirationDays" name="defaultExpirationDays" value="30" />
+
+            <label for="maxExpirationDays">Max Expiration (days):</label>
+            <input type="number" id="maxExpirationDays" name="maxExpirationDays" value="365" />
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="requirePassword" name="requirePassword" />
+                <label for="requirePassword">Require Password on All Shares</label>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="allowPublicSharing" name="allowPublicSharing" checked />
+                <label for="allowPublicSharing">Allow Public Sharing</label>
+            </div>
+        </div>
+
+        <div class="config-section">
+            <h2>Maintenance</h2>
+            <div class="checkbox-group">
+                <input type="checkbox" id="autoDeleteExpired" name="autoDeleteExpired" checked />
+                <label for="autoDeleteExpired">Auto-delete Expired Shares</label>
+            </div>
+
+            <label for="cleanupIntervalHours">Cleanup Interval (hours):</label>
+            <input type="number" id="cleanupIntervalHours" name="cleanupIntervalHours" value="24" />
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="enableAnalytics" name="enableAnalytics" />
+                <label for="enableAnalytics">Enable Analytics</label>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="enableDownloads" name="enableDownloads" checked />
+                <label for="enableDownloads">Allow Downloads</label>
+            </div>
+        </div>
+
+        <button type="submit">Save Configuration</button>
+    </form>
+
+    <script>
+        document.getElementById('configForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Configuration saved. (This is a placeholder - real implementation would POST to API)');
+        });
+    </script>
+</body>
+</html>
